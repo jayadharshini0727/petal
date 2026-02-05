@@ -1,0 +1,124 @@
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: #ed82d0;
+  color: #5a4a42;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #e3108f, #f4c47d);
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.intro {
+  max-width: 500px;
+  margin: auto;
+  font-size: 16px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 30px;
+  background: #9fc0ef;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background: #c28b76;
+}
+
+/* SECTIONS */
+.section {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.soft-bg {
+  background: #9bb48c;
+}
+
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-text {
+  font-size: 15px;
+  max-width: 500px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+/* CARDS */
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card,
+.product-card {
+  background: white;
+  padding: 25px;
+  width: 220px;
+  border-radius: 18px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.card h3,
+.product-card h3 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.note {
+  font-size: 13px;
+  color: #9b7d6c;
+}
+
+/* AFFIRMATION */
+.affirmation {
+  padding: 80px 20px;
+  background: #ee02e6;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+
+/* FOOTER */
+footer {
+  padding: 30px;
+  text-align: center;
+  font-size: 13px;
+  background: #d29f99;
+}
+
+.footer-note {
+  font-size: 11px;
+  margin-top: 8px;
+  color: #8a7a70;
+  border-image: ;
+
+}
